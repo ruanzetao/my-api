@@ -247,4 +247,8 @@ app.get('/users/:id/books', (req, res) => {
   res.json(borrowedBooks);
 });
 
-app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+if (require.main === module) {
+  app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+}
+
+module.exports = app;
