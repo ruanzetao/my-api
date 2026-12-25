@@ -20,9 +20,11 @@ Server runs at `http://localhost:3000`.
 | `GET` | `/users` | Get all users |
 | `POST` | `/users` | Create a new user |
 | `GET` | `/users/:id` | Get a single user by ID |
+| `DELETE` | `/users/:id` | Delete a user by ID |
 | `GET` | `/users/:id/books` | Get all books currently borrowed by a user |
 | `GET` | `/books` | Get all books |
 | `GET` | `/books/:id` | Get a single book by ID |
+| `DELETE` | `/books/:id` | Delete a book by ID |
 | `POST` | `/borrow` | Borrow a book for a user |
 | `POST` | `/return` | Return a borrowed book |
 
@@ -68,6 +70,19 @@ Returns a single user by ID.
 - `200 OK` — `{ "id": 1, "name": "An" }`
 - `404 Not Found` — `{ "message": "User not found" }`
 
+### `DELETE /users/:id`
+Deletes a user by ID and releases any books they had borrowed.
+
+**Responses**
+- `200 OK`
+```json
+{
+  "message": "User deleted successfully",
+  "user": { "id": 1, "name": "An" }
+}
+```
+- `404 Not Found` — `{ "message": "User not found" }`
+
 ### `GET /users/:id/books`
 Returns all books currently borrowed by the given user.
 
@@ -100,6 +115,19 @@ Returns a single book by ID.
 
 **Responses**
 - `200 OK` — `{ "id": 2, "title": "The Pragmatic Programmer", "author": "Andrew Hunt", "borrowedBy": null }`
+- `404 Not Found` — `{ "message": "Book not found" }`
+
+### `DELETE /books/:id`
+Deletes a book by ID.
+
+**Responses**
+- `200 OK`
+```json
+{
+  "message": "Book deleted successfully",
+  "book": { "id": 2, "title": "The Pragmatic Programmer", "author": "Andrew Hunt", "borrowedBy": null }
+}
+```
 - `404 Not Found` — `{ "message": "Book not found" }`
 
 ---

@@ -48,6 +48,19 @@ app.get('/users/:id', (req, res) => {
   res.json(user);
 });
 
+// Delete a user by id
+app.delete('/users/:id', (req, res) => {
+  const index = users.findIndex(u => u.id === Number(req.params.id));
+  if (index === -1) return res.status(404).json({ message: 'User not found' });
+
+  const [deletedUser] = users.splice(index, 1);
+  books.forEach(b => {
+    if (b.borrowedBy === deletedUser.id) b.borrowedBy = null;
+  });
+
+  res.json({ message: 'User deleted successfully', user: deletedUser });
+});
+
 // Get all books
 app.get('/books', (req, res) => {
   res.json(books);
@@ -58,6 +71,15 @@ app.get('/books/:id', (req, res) => {
   const book = books.find(b => b.id === Number(req.params.id));
   if (!book) return res.status(404).json({ message: 'Book not found' });
   res.json(book);
+});
+
+// Delete a book by id
+app.delete('/books/:id', (req, res) => {
+  const index = books.findIndex(b => b.id === Number(req.params.id));
+  if (index === -1) return res.status(404).json({ message: 'Book not found' });
+
+  const [deletedBook] = books.splice(index, 1);
+  res.json({ message: 'Book deleted successfully', book: deletedBook });
 });
 
 // Borrow a book
