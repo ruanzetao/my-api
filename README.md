@@ -20,6 +20,7 @@ Server runs at `http://localhost:3000`.
 | `GET` | `/users` | Get all users |
 | `POST` | `/users` | Create a new user |
 | `GET` | `/users/:id` | Get a single user by ID |
+| `PUT` | `/users/:id` | Update a user's `phoneNumber`, `idNumber`, or `name` |
 | `DELETE` | `/users/:id` | Delete a user by ID |
 | `GET` | `/users/:id/books` | Get all books currently borrowed by a user |
 | `GET` | `/books` | Get all books |
@@ -68,6 +69,33 @@ Returns a single user by ID.
 
 **Responses**
 - `200 OK` — `{ "id": 1, "name": "An" }`
+- `404 Not Found` — `{ "message": "User not found" }`
+
+### `PUT /users/:id`
+Updates a user's `phoneNumber`, `idNumber`, and/or `name`.
+
+**Request Body**
+```json
+{
+  "phoneNumber": "0901234567",
+  "idNumber": "079099001234"
+}
+```
+
+**Responses**
+- `200 OK`
+```json
+{
+  "message": "User updated successfully",
+  "user": {
+    "id": 1,
+    "name": "An",
+    "phoneNumber": "0901234567",
+    "idNumber": "079099001234"
+  }
+}
+```
+- `400 Bad Request` — `{ "message": "At least one of name, phoneNumber, or idNumber is required" }` or `{ "message": "name cannot be empty" }`
 - `404 Not Found` — `{ "message": "User not found" }`
 
 ### `DELETE /users/:id`

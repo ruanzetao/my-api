@@ -5,56 +5,56 @@ const PORT = 3000;
 app.use(express.json());
 
 const users = [
-  { id: 1, name: 'An' },
-  { id: 2, name: 'Binh' },
-  { id: 3, name: 'Cuong' },
-  { id: 4, name: 'Dung' },
-  { id: 5, name: 'Hoa' },
-  { id: 6, name: 'Minh' },
-  { id: 7, name: 'Lan' },
-  { id: 8, name: 'Tuan' },
-  { id: 9, name: 'Linh' },
-  { id: 10, name: 'Nam' },
-  { id: 11, name: 'Trang' },
-  { id: 12, name: 'Huy' },
-  { id: 13, name: 'Mai' },
-  { id: 14, name: 'Khoa' },
-  { id: 15, name: 'Ngoc' },
-  { id: 16, name: 'Phuc' },
-  { id: 17, name: 'Thao' },
-  { id: 18, name: 'Dat' },
-  { id: 19, name: 'Vy' },
-  { id: 20, name: 'Duc' },
-  { id: 21, name: 'Hanh' },
-  { id: 22, name: 'Long' },
-  { id: 23, name: 'Nhi' },
-  { id: 24, name: 'Quang' },
-  { id: 25, name: 'Quynh' },
-  { id: 26, name: 'Son' },
-  { id: 27, name: 'Tam' },
-  { id: 28, name: 'Thanh' },
-  { id: 29, name: 'Tien' },
-  { id: 30, name: 'Trung' },
-  { id: 31, name: 'Uyen' },
-  { id: 32, name: 'Vinh' },
-  { id: 33, name: 'Yen' },
-  { id: 34, name: 'Bao' },
-  { id: 35, name: 'Chi' },
-  { id: 36, name: 'Duy' },
-  { id: 37, name: 'Giang' },
-  { id: 38, name: 'Hai' },
-  { id: 39, name: 'Hieu' },
-  { id: 40, name: 'Khang' },
-  { id: 41, name: 'Khanh' },
-  { id: 42, name: 'Kien' },
-  { id: 43, name: 'Lam' },
-  { id: 44, name: 'Loc' },
-  { id: 45, name: 'My' },
-  { id: 46, name: 'Nga' },
-  { id: 47, name: 'Nhat' },
-  { id: 48, name: 'Phat' },
-  { id: 49, name: 'Phuong' },
-  { id: 50, name: 'Truc' },
+  { id: 1, name: 'An', phoneNumber: '0901000001', idNumber: '079099000001' },
+  { id: 2, name: 'Binh', phoneNumber: '0901000002', idNumber: '079099000002' },
+  { id: 3, name: 'Cuong', phoneNumber: '0901000003', idNumber: '079099000003' },
+  { id: 4, name: 'Dung', phoneNumber: '0901000004', idNumber: '079099000004' },
+  { id: 5, name: 'Hoa', phoneNumber: '0901000005', idNumber: '079099000005' },
+  { id: 6, name: 'Minh', phoneNumber: '0901000006', idNumber: '079099000006' },
+  { id: 7, name: 'Lan', phoneNumber: '0901000007', idNumber: '079099000007' },
+  { id: 8, name: 'Tuan', phoneNumber: '0901000008', idNumber: '079099000008' },
+  { id: 9, name: 'Linh', phoneNumber: '0901000009', idNumber: '079099000009' },
+  { id: 10, name: 'Nam', phoneNumber: '0901000010', idNumber: '079099000010' },
+  { id: 11, name: 'Trang', phoneNumber: '0901000011', idNumber: '079099000011' },
+  { id: 12, name: 'Huy', phoneNumber: '0901000012', idNumber: '079099000012' },
+  { id: 13, name: 'Mai', phoneNumber: '0901000013', idNumber: '079099000013' },
+  { id: 14, name: 'Khoa', phoneNumber: '0901000014', idNumber: '079099000014' },
+  { id: 15, name: 'Ngoc', phoneNumber: '0901000015', idNumber: '079099000015' },
+  { id: 16, name: 'Phuc', phoneNumber: '0901000016', idNumber: '079099000016' },
+  { id: 17, name: 'Thao', phoneNumber: '0901000017', idNumber: '079099000017' },
+  { id: 18, name: 'Dat', phoneNumber: '0901000018', idNumber: '079099000018' },
+  { id: 19, name: 'Vy', phoneNumber: '0901000019', idNumber: '079099000019' },
+  { id: 20, name: 'Duc', phoneNumber: '0901000020', idNumber: '079099000020' },
+  { id: 21, name: 'Hanh', phoneNumber: '0901000021', idNumber: '079099000021' },
+  { id: 22, name: 'Long', phoneNumber: '0901000022', idNumber: '079099000022' },
+  { id: 23, name: 'Nhi', phoneNumber: '0901000023', idNumber: '079099000023' },
+  { id: 24, name: 'Quang', phoneNumber: '0901000024', idNumber: '079099000024' },
+  { id: 25, name: 'Quynh', phoneNumber: '0901000025', idNumber: '079099000025' },
+  { id: 26, name: 'Son', phoneNumber: '0901000026', idNumber: '079099000026' },
+  { id: 27, name: 'Tam', phoneNumber: '0901000027', idNumber: '079099000027' },
+  { id: 28, name: 'Thanh', phoneNumber: '0901000028', idNumber: '079099000028' },
+  { id: 29, name: 'Tien', phoneNumber: '0901000029', idNumber: '079099000029' },
+  { id: 30, name: 'Trung', phoneNumber: '0901000030', idNumber: '079099000030' },
+  { id: 31, name: 'Uyen', phoneNumber: '0901000031', idNumber: '079099000031' },
+  { id: 32, name: 'Vinh', phoneNumber: '0901000032', idNumber: '079099000032' },
+  { id: 33, name: 'Yen', phoneNumber: '0901000033', idNumber: '079099000033' },
+  { id: 34, name: 'Bao', phoneNumber: '0901000034', idNumber: '079099000034' },
+  { id: 35, name: 'Chi', phoneNumber: '0901000035', idNumber: '079099000035' },
+  { id: 36, name: 'Duy', phoneNumber: '0901000036', idNumber: '079099000036' },
+  { id: 37, name: 'Giang', phoneNumber: '0901000037', idNumber: '079099000037' },
+  { id: 38, name: 'Hai', phoneNumber: '0901000038', idNumber: '079099000038' },
+  { id: 39, name: 'Hieu', phoneNumber: '0901000039', idNumber: '079099000039' },
+  { id: 40, name: 'Khang', phoneNumber: '0901000040', idNumber: '079099000040' },
+  { id: 41, name: 'Khanh', phoneNumber: '0901000041', idNumber: '079099000041' },
+  { id: 42, name: 'Kien', phoneNumber: '0901000042', idNumber: '079099000042' },
+  { id: 43, name: 'Lam', phoneNumber: '0901000043', idNumber: '079099000043' },
+  { id: 44, name: 'Loc', phoneNumber: '0901000044', idNumber: '079099000044' },
+  { id: 45, name: 'My', phoneNumber: '0901000045', idNumber: '079099000045' },
+  { id: 46, name: 'Nga', phoneNumber: '0901000046', idNumber: '079099000046' },
+  { id: 47, name: 'Nhat', phoneNumber: '0901000047', idNumber: '079099000047' },
+  { id: 48, name: 'Phat', phoneNumber: '0901000048', idNumber: '079099000048' },
+  { id: 49, name: 'Phuong', phoneNumber: '0901000049', idNumber: '079099000049' },
+  { id: 50, name: 'Truc', phoneNumber: '0901000050', idNumber: '079099000050' },
 ];
 
 const books = [
@@ -117,7 +117,7 @@ app.get('/users', (req, res) => {
 
 // Create a new user
 app.post('/users', (req, res) => {
-  const { name } = req.body;
+  const { name, phoneNumber = null, idNumber = null } = req.body;
   if (!name || !name.trim()) {
     return res.status(400).json({ message: 'name is required' });
   }
@@ -125,6 +125,8 @@ app.post('/users', (req, res) => {
   const newUser = {
     id: users.length > 0 ? Math.max(...users.map(u => u.id)) + 1 : 1,
     name: name.trim(),
+    phoneNumber: phoneNumber ? String(phoneNumber).trim() : null,
+    idNumber: idNumber ? String(idNumber).trim() : null,
   };
   users.push(newUser);
   res.status(201).json(newUser);
@@ -135,6 +137,32 @@ app.get('/users/:id', (req, res) => {
   const user = users.find(u => u.id === Number(req.params.id));
   if (!user) return res.status(404).json({ message: 'User not found' });
   res.json(user);
+});
+
+// Update a user (save phone number and ID number)
+app.put('/users/:id', (req, res) => {
+  const user = users.find(u => u.id === Number(req.params.id));
+  if (!user) return res.status(404).json({ message: 'User not found' });
+
+  const { name, phoneNumber, idNumber } = req.body;
+  if (phoneNumber === undefined && idNumber === undefined && name === undefined) {
+    return res.status(400).json({ message: 'At least one of name, phoneNumber, or idNumber is required' });
+  }
+
+  if (name !== undefined) {
+    if (!String(name).trim()) {
+      return res.status(400).json({ message: 'name cannot be empty' });
+    }
+    user.name = String(name).trim();
+  }
+  if (phoneNumber !== undefined) {
+    user.phoneNumber = phoneNumber === null ? null : String(phoneNumber).trim();
+  }
+  if (idNumber !== undefined) {
+    user.idNumber = idNumber === null ? null : String(idNumber).trim();
+  }
+
+  res.json({ message: 'User updated successfully', user });
 });
 
 // Delete a user by id
