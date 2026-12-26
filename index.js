@@ -110,6 +110,16 @@ const books = [
   { id: 50, title: 'Kubernetes in Action', author: 'Marko Luksa', borrowedBy: null },
 ];
 
+// Welcome message
+app.get('/', (req, res) => {
+  res.json({ message: 'Welcome to my-api' });
+});
+
+// Health check
+app.get('/health', (req, res) => {
+  res.json({ status: 'ok' });
+});
+
 // Get all users
 app.get('/users', (req, res) => {
   res.json(users);

@@ -17,6 +17,8 @@ Server runs at `http://localhost:3000`.
 
 | Method | Endpoint | Description |
 | --- | --- | --- |
+| `GET` | `/` | Welcome message |
+| `GET` | `/health` | Health check (`{"status":"ok"}`) |
 | `GET` | `/users` | Get all users |
 | `POST` | `/users` | Create a new user |
 | `GET` | `/users/:id` | Get a single user by ID |
